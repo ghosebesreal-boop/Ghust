@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <meta name="theme-color" content="#101510" />
+  <title>Elemental Realm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="game">
+    <canvas id="world" aria-label="3D elemental realm scene"></canvas>
+    <div class="vignette"></div>
+    <header id="topbar" class="topbar hidden">
+      <button class="brand" data-action="home"><span class="brand-mark">✦</span><span>ELEMENTAL <b>REALM</b></span></button>
+      <div class="resources"><span class="resource"><i class="orb green">✦</i><b id="essences">0</b><small>ESSENCE</small></span><span class="resource"><i class="orb violet">◆</i><b id="gems">0</b><small>GEMS</small></span><span class="level-chip"><span>LV</span><b id="level">1</b></span></div>
+      <button class="profile" data-action="codex"><span class="avatar-mini">✧</span><span id="player-name">Wayfarer</span><span class="chevron">⌄</span></button>
+    </header>
+    <main id="screen"></main>
+    <div id="toast" class="toast"></div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
